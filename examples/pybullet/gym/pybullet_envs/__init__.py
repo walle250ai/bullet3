@@ -1,6 +1,11 @@
 import gym
 from gym.envs.registration import registry, make, spec
 
+from .vector_env import VectorEnv
+from .async_vector_env import AsyncVectorEnv
+
+__all__ = ['VectorEnv', 'AsyncVectorEnv']
+
 
 def register(id, *args, **kvargs):
   if id in registry.env_specs:
